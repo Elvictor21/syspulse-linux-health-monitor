@@ -4,14 +4,24 @@ from schema import SystemMetrics
 from fastapi.middleware.cors import CORSMiddleware
 from database import create_tables, save_metrics, get_metrics_history
 from datetime import datetime
+import os
 
 app= FastAPI()
+
+
+frontend_origin = os.getenv("FRONTEND_ORIGIN")
+
+allowed_origins = [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+]
+
+if frontend_origin:
+    allowed_origins.append(frontend_origin)
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://127.0.0.1:5173"
-    ],
+    allow_origins=allowed_origins,
     allow_methods=["GET"],
     allow_headers=["*"],
 )
