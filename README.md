@@ -1,6 +1,7 @@
 # SysPulse — Linux Server Health Monitor
 
 **A real-time Linux system monitoring dashboard built with FastAPI, React, and MongoDB.**
+![SysPulse Dashboard](syspulse-dashboard.png)
 
 [Live Dashboard](https://syspulse-dashboard.onrender.com) · [API Documentation](https://syspulse-api-zy3r.onrender.com/docs) · [GitHub Repository](https://github.com/Elvictor21/syspulse-linux-health-monitor)
 
