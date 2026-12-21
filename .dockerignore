@@ -1,0 +1,16 @@
+
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.git/
+.env
+*.log
+.pytest_cache/
+.idea/
+.vscode/
+node_modules/
+frontend/
+syspulse.db
